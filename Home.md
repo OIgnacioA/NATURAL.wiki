@@ -2,28 +2,28 @@ Welcome to the NATURAL wiki!
 
 
 
-````markdown
-# 📝 Tutorial: Primer Programa en Natural con Subprogramas y Acumuladores
 
-Este tutorial est\u00e1 basado en un ejemplo funcional que lee precios desde una vista, llama a un subprograma para acumularlos y luego muestra el total. Est\u00e1 dise\u00f1ado para principiantes en el lenguaje **Natural** y cubre muchos conceptos esenciales paso a paso.
+📝 Tutorial: **Primer Programa en Natural con Subprogramas y Acumuladores**
+
+Este primr ejemplo  basado en un ejemplo funcional que lee precios desde una vista, llama a un subprograma para acumularlos y luego muestra el total. Est\u00e1 dise\u00f1ado para principiantes en el lenguaje **Natural** y cubre muchos conceptos esenciales paso a paso.
 
 ---
 
-## 🔧 1. Entorno de trabajo en NaturalONE
+# 🔧 1. Entorno de trabajo en NaturalONE
 
 - Natural trabaja **siempre sobre un servidor**, local o remoto.
 - **Siempre se debe guardar (`Save`) y luego ejecutar `STOW`** para que el objeto sea ejecutable.
-- Todos los objetos deben estar en la **misma biblioteca (Library)** para que puedan interactuar entre s\u00ed.
+- Todos los objetos deben estar en la **misma biblioteca (Library)** para que puedan interactuar entre sí
 
 ---
 
 ## 📁 2. Archivos involucrados
 
-Dentro de la biblioteca `CRUISE16`, se encuentran:
+Dentro de la biblioteca `Principal`, se encuentran:
 
 - `LEER-DAT.NSP` &rarr; programa principal
 - `SUBPRACT.NSN` &rarr; subprograma
-- `NCCRUISE.NSD` &rarr; vista (DDM)
+- `NCCRUISE.NSD` &rarr; vista (DDM usada en este ejemplo)
 
 ---
 
@@ -52,12 +52,12 @@ WRITE 'PRECIO TOTAL ACUMULADO:' #TOTAL
 END
 ````
 
-### Explicaci\u00f3n paso a paso:
+### Explicación paso a paso:
 
 * `V-CONTRATO` es una vista de la tabla `NCCRUISE`, accediendo al campo `PRICE-2W`.
 * `#PRECIO` y `#TOTAL` son variables locales.
 * `READ (3)` realiza la lectura de tres registros de la vista, ordenados por `CRUISE-ID`.
-* `CALLNAT` llama al subprograma pasando tres par\u00e1metros en orden:
+* `CALLNAT` llama al subprograma pasando tres parámetros en orden:
 
   1. La opci\u00f3n `'ADD '` (rellenada a A4).
   2. El precio.
@@ -86,7 +86,7 @@ END-IF
 END
 ```
 
-### Explicaci\u00f3n:
+### Explicación:
 
 * `PARAMETER` define los datos que se reciben desde el programa principal.
 * `#TOTAL-OUT` usa `BY VALUE RESULT`, lo que **permite devolver el valor modificado**.
@@ -98,11 +98,11 @@ END
 ## ⚠️ 5. Comportamiento de Natural a tener en cuenta
 
 * Las **variables locales** se reinician en cada llamada a un subprograma.
-* Las **variables globales** (`GLOBAL USING`) requieren configuraci\u00f3n especial para mantener estado y no siempre funcionan en NaturalONE.
-* Los **par\u00e1metros deben coincidir en orden, tipo y longitud exactos**. Por ejemplo, si esper\u00e1s `A4`, deb\u00e9s pasar `'ADD '` y no `'ADD'`.
+* Las **variables globales** (`GLOBAL USING`) requieren configuración especial para mantener estado y no siempre funcionan en NaturalONE.
+* Los **parámetros deben coincidir en orden, tipo y longitud exactos**. Por ejemplo, si esper\u00e1s `A4`, deb\u00e9s pasar `'ADD '` y no `'ADD'`.
 * **Nunca ejecutes el subprograma directamente**, siempre desde el programa principal.
 * **Todos los objetos deben estar `STOW`eados** antes de ejecutar.
-* **Todos deben vivir en la misma biblioteca** (ej: `CRUISE16`) para funcionar correctamente.
+* **Todos deben vivir en la misma biblioteca**  para funcionar correctamente.
 
 ---
 
@@ -117,18 +117,12 @@ PRECIO TOTAL ACUMULADO:     6308.00
 
 ---
 
-## 🎓 7. Conclusi\u00f3n
+## 🎓 7. Conclusión
 
 Este ejercicio muestra:
 
-* C\u00f3mo usar `VIEW` para leer datos.
-* C\u00f3mo llamar a un subprograma con `CALLNAT`.
-* C\u00f3mo acumular valores con `BY VALUE RESULT`.
-* C\u00f3mo estructurar correctamente un proyecto NaturalONE.
-
-Este ejemplo sirve como una excelente base para programas m\u00e1s complejos con submen\u00fas, validaciones y reglas de negocio.
-
----
+* Cómo usar `VIEW` para leer datos.
+* Cómo llamar a un subprograma con `CALLNAT`.
 
 ```
 
