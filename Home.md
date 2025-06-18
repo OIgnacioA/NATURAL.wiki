@@ -1,7 +1,6 @@
 Welcome to the NATURAL wiki!
 
 
-¡Claro! A continuación te dejo el mismo contenido convertido a formato **Markdown**, listo para que lo copies y pegues en una wiki de GitHub. Usa encabezados, código formateado, listas y secciones bien estructuradas:
 
 ````markdown
 # 📝 Tutorial: Primer Programa en Natural con Subprogramas y Acumuladores
@@ -133,6 +132,4 @@ Este ejemplo sirve como una excelente base para programas m\u00e1s complejos con
 
 ```
 
-¿Querés que lo convierta también a un archivo `.md` descargable o lo suba como PR o issue a un repositorio si me das el enlace?
-```
 
