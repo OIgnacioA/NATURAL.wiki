@@ -57,20 +57,20 @@ READ (5) V-CONTRATO LOGICAL BY V-CONTRATO.CRUISE-ID
 ### 3. `PERFORM MOSTRAR-PUERTO`
 
 * `PERFORM` ejecuta una **subrutina interna**, que se define más abajo.
-* Esto es útil para **evitar repetir c\u00f3digo** y tenerlo más ordenado.
+* Esto es útil para **evitar repetir código** y tenerlo más ordenado.
 
 ---
 
 ### 4. `SKIP 1`
 
-* Es una orden de **salto de l\u00ednea** en la salida por pantalla.
-* Separa cada resultado con una l\u00ednea en blanco.
+* Es una orden de **salto de línea** en la salida por pantalla.
+* Separa cada resultado con una línea en blanco.
 
 ---
 
 ### 5. `DEFINE SUBROUTINE` ... `END-SUBROUTINE`
 
-* Ac\u00e1 definimos la **subrutina interna** llamada `MOSTRAR-PUERTO`.
+* Acá definimos la **subrutina interna** llamada `MOSTRAR-PUERTO`.
 
 ```natural
 DEFINE SUBROUTINE MOSTRAR-PUERTO
@@ -78,7 +78,7 @@ DEFINE SUBROUTINE MOSTRAR-PUERTO
 END-SUBROUTINE
 ```
 
-* Esta subrutina **imprime el nombre del puerto destino** que se est\u00e1 leyendo en ese momento.
+* Esta subrutina **imprime el nombre del puerto destino** que se esté leyendo en ese momento.
 * Al llamarla con `PERFORM`, accede directamente al valor del registro actual del `READ`.
 
 ---
