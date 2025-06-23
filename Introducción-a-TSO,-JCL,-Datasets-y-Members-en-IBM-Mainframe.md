@@ -3,9 +3,7 @@ Este documento resume los conceptos clave aprendidos sobre el entorno IBM Mainfr
 
 ---
 
-## ¿Qué estoy aprendiendo?
-
-Estás aprendiendo a manejar un entorno **IBM Mainframe**, utilizando:
+## Entorno **IBM Mainframe** :
 
 - **TSO (Time Sharing Option)**: consola interactiva para usuarios.
 - **ISPF (Interactive System Productivity Facility)**: interfaz con menús para editar archivos, ejecutar trabajos, etc.
@@ -145,16 +143,5 @@ Usando términos modernos:
 8. Navegar `3.4` para listar datasets y ver sus tipos (`PO`, `PS`) con F11.
 9. Diferenciar entre ver, editar, ejecutar datasets y members según el menú de ISPF.
 
----
-
-## Próximos pasos sugeridos
-
-- Practicar creando tu propio dataset particionado (`PO`).
-- Crear un nuevo member dentro y escribir un pequeño JCL (aunque no lo ejecutes).
-- Ver cómo explorar el contenido de un member con `View` o `Edit`.
-- Explorar la opción `Submit` para correr un job desde ISPF.
-- Documentar tus propios ejemplos para el wiki.
-
----
 
 
