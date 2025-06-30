@@ -28,7 +28,7 @@ Este documento resume tres tareas que se pueden realizar en el entorno de z/OS u
 ![image](https://github.com/user-attachments/assets/3079814e-33be-4e9f-a66d-7430e586cd97)
 
 4. Usar el comando `SUB` para enviar el job.
-
+En la linea 15 la direccion de entrega, debajo el nombre dle archivo entre comillas simples, y luego a un espacio el nombre que se le quiere dar.
 ![image](https://github.com/user-attachments/assets/fbb516aa-1a7d-4765-9750-5b7996ca77d3)
 
 5. Verificar el resultado:
