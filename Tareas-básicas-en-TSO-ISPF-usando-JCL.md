@@ -64,7 +64,7 @@ Nombre del Archivo, y volumen donde está alojado.
    - `C` → Catalogar (si no está registrado)
    - Dentro de Browse, escribir `BOTTOM` para ir al final del archivo
 
-aquis e aplica la D para borrarlo: 
+aqui se aplica la D para borrarlo: 
 
 ![image](https://github.com/user-attachments/assets/5eadd87c-87f9-44e5-9648-b1feba84db36)
 
