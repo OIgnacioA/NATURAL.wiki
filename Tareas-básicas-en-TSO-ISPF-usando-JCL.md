@@ -21,37 +21,15 @@ Este documento resume tres tareas que se pueden realizar en el entorno de z/OS u
 
 2. Completar en el panel de edición:
 
-```
-Project . . . : INMO  
-Group . . . . : JCL  
-Type  . . . . : EMISION  
-Member . . . : FTPDDONC  
-```
+![image](https://github.com/user-attachments/assets/ac375fcd-7955-48fb-9f7e-323ea77f9869)
 
 3. Ver y editar el contenido JCL del job:
 
-```jcl
-//D752032F JOB NACHO,CLASS=K,MSGCLASS=T
-//STEP20    EXEC PGM=FTP,REGION=4096K,
-//          PARM='DONCIC.TEST.ARBA.GOV.AR (EXIT TIMEOUT 90'
-//*         PARM='TYSON.ARBA.GOV.AR (EXIT TIMEOUT 120'
-//* Comentá el servidor que no se usará (test o desarrollo)
-
-//SYSMDUMP  DD SYSOUT=*
-//SYSPRINT  DD SYSOUT=*
-//OUTPUT    DD SYSOUT=*
-//INPUT     DD *
-operemi operemi
-LOCSITE SBD=(IBM-1145,ISO8859-1)
-SENDSITE
-CD /operemi/PDF/AUT
-BIN
-PUT 'POOL.EMI.RU20252.CO' PDFAUT_20252.CO
-QUIT
-/*
-```
+![image](https://github.com/user-attachments/assets/3079814e-33be-4e9f-a66d-7430e586cd97)
 
 4. Usar el comando `SUB` para enviar el job.
+
+![image](https://github.com/user-attachments/assets/fbb516aa-1a7d-4765-9750-5b7996ca77d3)
 
 5. Verificar el resultado:
    - Desde el menú principal: `SD.ST`
@@ -74,10 +52,7 @@ QUIT
 
 2. Completar:
 
-```
-Dsname Level  . . . : SISTE.AUT.RECGEN.NOBUEN.TXT  
-Volume serial . . . : PROTE2  
-```
+![image](https://github.com/user-attachments/assets/6126ef7c-14c9-4c3b-9e5e-85b99d23034f)
 
 3. Acciones disponibles:
    - `D` → Delete
@@ -85,8 +60,7 @@ Volume serial . . . : PROTE2
    - `C` → Catalogar (si no está registrado)
    - Dentro de Browse, escribir `BOTTOM` para ir al final del archivo
 
-4. Activar confirmación:
-   - Marcar con `/` la opción `Confirm Data Set Delete`
+![image](https://github.com/user-attachments/assets/5eadd87c-87f9-44e5-9648-b1feba84db36)
 
 ---
 
@@ -103,33 +77,19 @@ Volume serial . . . : PROTE2
 
 2. Modificar el JCL:
 
-```jcl
-//D752657T JOB RSS,CLASS=K,MSGCLASS=L,REGION=4096K
-// JCLLIB ORDER=(USER.PROCBTC)
-//*
-//PAS010 EXEC PGM=ICETOOL
-//TOOLMSG DD SYSOUT=*
-//DFSMSG  DD SYSOUT=*
-//SYSUT1  DD DSN=TAPEASIS.ARCHIVO.ENTRADA,
-//         DISP=OLD,UNIT=3390,VOL=SER=MANTOC
-//*        DISP=OLD,UNIT=RTVTS
-//SYSUT2  DD DSN=SISTE.SALIDA.TXT,
-//         UNIT=3390,VOL=SER=PROTE2,
-//         DCB=(LRECL=7566,RECFM=FB),
-//         SPACE=(CYL,(950,1),RLSE),DISP=(,CATLG)
-//SORTWK01 DD UNIT=3390,VOL=SER=PROTE3,SPACE=(CYL,900)
-```
+![image](https://github.com/user-attachments/assets/9fbc7716-22a1-4904-b6ae-449ae4618c20)
 
 3. Modificar la sección de control:
 
-```jcl
-//CON1CNTL DD *
-  OUTFIL FNAMES=SYSUT2,
-  BUILD=(1:1,7566)
-/*
-```
+![image](https://github.com/user-attachments/assets/d58c348b-d99c-4220-b565-53cf89481e0a)
 
----
+#En naranjita, la primer linea comentala y descomenta la segunda.
+
+#En rosita, despues de DSN el nuevo nombre que le queres poner
+
+![image](https://github.com/user-attachments/assets/59c393b2-9278-4fb5-a9a0-37499028cbea)
+
+#Ahi en SYSUT2, en rojito especificas el volumen logico  (del almacenamiento) donde queres dejar el archivo, ponele PROTE2
 
 ## 📘 Glosario
 
