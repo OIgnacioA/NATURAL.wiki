@@ -161,10 +161,3 @@ Volume serial . . . : PROTE2
 - `C`: cataloga un dataset.
 - `/ Confirm Data Set Delete`: activa confirmación antes de borrar.
 
----
-
-## 🏁 Fin del documento
-
-Autor: Sehent  
-Fecha: 30/06/2025  
-Uso interno - Capacitación en TSO/ISPF y JCL
