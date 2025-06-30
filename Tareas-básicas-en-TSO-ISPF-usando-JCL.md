@@ -23,7 +23,7 @@ Este documento resume tres tareas que se pueden realizar en el entorno de z/OS u
 
 ![image](https://github.com/user-attachments/assets/ac375fcd-7955-48fb-9f7e-323ea77f9869)
 
-3. Ver y editar el contenido JCL del job: se comenta "/*"  el servidor que no se va a utilizar. y se tiene en ceunta su susario y contraseña
+3. Ver y editar el contenido JCL del job: se comenta "/*"  el servidor que no se va a utilizar. y se tiene en cuenta su susario y contraseña. (Linea 12)
 
 ![image](https://github.com/user-attachments/assets/3079814e-33be-4e9f-a66d-7430e586cd97)
 
