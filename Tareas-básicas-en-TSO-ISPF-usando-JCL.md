@@ -54,6 +54,8 @@ En la linea 15 la direccion de entrega, debajo el nombre del archivo entre comil
 
 2. Completar:
 
+Nombre del Archivo, y volumen donde está alojado.
+
 ![image](https://github.com/user-attachments/assets/6126ef7c-14c9-4c3b-9e5e-85b99d23034f)
 
 3. Acciones disponibles:
