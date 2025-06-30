@@ -89,13 +89,13 @@ aqui se aplica la D para borrarlo:
 
 ![image](https://github.com/user-attachments/assets/d58c348b-d99c-4220-b565-53cf89481e0a)
 
-#En naranjita, la primer linea comentala y descomenta la segunda.
+### En naranja, la primer linea se comenta y descomenta la segunda.
 
-#En rosita, despues de DSN el nuevo nombre que le queres poner
+### En rosa, despues de DSN el nuevo nombre que se le quiera poner
 
 ![image](https://github.com/user-attachments/assets/59c393b2-9278-4fb5-a9a0-37499028cbea)
 
-#Ahi en SYSUT2, en rojito especificas el volumen logico  (del almacenamiento) donde queres dejar el archivo, ponele PROTE2
+### Ahi en SYSUT2, en rojo se especifica el volumen logico  (del almacenamiento) donde se quiere dejar el archivo, ponele PROTE2
 
 ## 📘 Glosario
 
