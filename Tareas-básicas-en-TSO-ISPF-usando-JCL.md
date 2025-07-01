@@ -95,8 +95,12 @@ Un archivo puede estar guardado en un disco (rápido, de acceso aleatorio) o en 
 La Solución en JCL: Se usa el parámetro UNIT para decirle al sistema qué tipo de dispositivo usar.
 UNIT=3390: Indica que el archivo está en un disco (DASD - Direct Access Storage Device).
 UNIT=RTVTS: Indica que el archivo está en una cinta (en este caso, un Sistema de Cintas Virtuales).
-La Acción (Comentar/Descomentar): El JCL de la imagen está preparado para ambos casos. Al comentar una línea y descomentar la otra, simplemente estás seleccionando la fuente del archivo de entrada (SYSUT1): ¿lo leemos del disco o de la cinta?
-La idea principal: Tienes que decirle al sistema operativo si debe buscar un "disco duro" (UNIT=3390) o una "unidad de cinta" (UNIT=RTVTS) para encontrar tu fichero.
+La Acción (Comentar/Descomentar): El JCL de la imagen está preparado para ambos casos. 
+Al comentar una línea y descomentar la otra, simplemente estás seleccionando la fuente del archivo de entrada (SYSUT1): 
+
+Se lee del disco o de la cinta?
+
+Se debe decir al sistema operativo si debe buscar un "disco duro" (UNIT=3390) o una "unidad de cinta" (UNIT=RTVTS) para encontrar tu fichero.
 
 ### # Para leer un archivo que sabes que está en un disco (ej. MANTOC):
 Dejas el JCL tal y como está en la imagen. La línea con UNIT=3390 está activa y la de UNIT=RTVTS está comentada.
