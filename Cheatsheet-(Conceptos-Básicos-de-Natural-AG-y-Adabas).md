@@ -591,7 +591,7 @@ Natural proporciona un conjunto exhaustivo de funciones intrínsecas para la man
 
 -----
 
-## 9\. Sentencias Útiles Misceláneas ✨
+## 9\. Sentencias Útiles Misceláneas 
 
 Esta sección cubre un conjunto de sentencias Natural que, aunque no se categorizan en las secciones anteriores, son fundamentales para la gestión de recursos, la depuración y la automatización.
 
