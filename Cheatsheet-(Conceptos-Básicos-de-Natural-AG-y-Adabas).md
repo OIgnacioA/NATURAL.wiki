@@ -1,6 +1,3 @@
-# Conceptos Fundamentales de Natural AG
-
-
 ## 1\. Entorno de Desarrollo y Estructura Lógica 
 
 El desarrollo en Natural AG se fundamenta en una estructura modular y un entorno de desarrollo integrado (IDE) robusto.
