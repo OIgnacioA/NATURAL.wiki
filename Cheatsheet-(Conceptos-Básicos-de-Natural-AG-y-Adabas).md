@@ -1,7 +1,7 @@
 # Conceptos Fundamentales de Natural AG
 
 
-### 1\. Entorno de Desarrollo y Estructura Lógica 
+## 1\. Entorno de Desarrollo y Estructura Lógica 
 
 El desarrollo en Natural AG se fundamenta en una estructura modular y un entorno de desarrollo integrado (IDE) robusto.
 
@@ -41,7 +41,7 @@ El desarrollo en Natural AG se fundamenta en una estructura modular y un entorno
 
 -----
 
-### 2\. Tipos de Datos Fundamentales
+## 2\. Tipos de Datos Fundamentales
 
 Natural es un lenguaje de programación **fuertemente tipado**, lo que exige la declaración explícita del tipo y la longitud de cada variable. Esta característica contribuye a la integridad de los datos y a la optimización del rendimiento.
 
@@ -450,7 +450,7 @@ Las sentencias de entrada/salida en Natural están diseñadas para facilitar la 
 
 ---
 
-### 7. Manejo de Errores y Mensajes
+## 7. Manejo de Errores y Mensajes
 
 * **`ON ERROR`:** Bloque para manejar errores específicos de Adabas o Natural.
 * **`ESCAPE ROUTINE`:** Para manejar interrupciones del usuario (ej. tecla `PF3`).
